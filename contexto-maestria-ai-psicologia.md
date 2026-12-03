@@ -81,7 +81,7 @@ Programas que conectan **interacción humano-AI, modelado computacional de la co
 |---|---|---|---|---|---|---|
 | **cog-SUP NCIA** (Paris Cité + Sorbonne, Master Cognitive Science, track Computational Neuroscience & AI) | Francia | **1** | Inglés (mayoría) + algunas electivas en francés | ★★★★★ — lab MOCAH/LIP6 (Human Learning-Centered Computing, Bouchet) + curso Human-AI Interactions + ML real (Sigaud RL, Gallinari AMAL) | Alta — perfil "psicología con herramientas computacionales" es su perfil ideal alterno | **Top prioridad.** Coincidencia más limpia con el objetivo. Contactar a Bouchet/Khamassi antes de aplicar. |
 | **ENS-PSL Cogmaster** (ENS-PSL & EHESS, Master Cognitive Science) | Francia | **1** | Inglés (algo de contenido en francés) | ★★★★ — cog-sci de élite, modelling track; menos ingeniería de building que NCIA | Alta pero muy selectiva (~40 plazas M2) | **Top prioridad.** Aplicar también al PSL PhD Track (5 años financiado) **si reabre** — ⚠️ el track de Cognitive Sciences no abre para entrada 2027 (ver Timeline). Requiere muestra escrita de investigación. |
-| **Milano HCAI** (Università di Milano Statale + Bicocca + Pavia, Human-Centered AI) | Italia | **2** | Inglés (100%) | ★★ — track Human-AI Interaction; orientación profesionalizante | Alta — el requisito 12 CFU cuantitativos + 12 CFU psico calza con el perfil mixto | **Safety de admisión.** Barato. Señal de investigación más débil. |
+| **Milano HCAI** (Università di Milano Statale + Bicocca + Pavia, Human-Centered AI) | Italia | **2** | Inglés (100%) | ★★ — tracks 2026/27: HYBRID AI / NEURO-AI / AI AND LAW (antes se anotaba "Human-AI Interaction"); orientación profesionalizante. También aplica a B (track NEURO-AI) | Alta — el requisito 12 CFU cuantitativos + 12 CFU psico calza con el perfil mixto | **Safety de admisión.** Barato. Señal de investigación más débil. |
 | **Trento AIS — Neurocognitive Architectures** (Università di Trento, MSc AI Systems) | Italia | **3** | Inglés (100%) | ★★★★ — fusión neuro-AI real vía CIMeC | **Condicional** — exige ≥12 ECTS INF/01 o ING-INF/05; psicología no califica sin remediación | Aplicar solo si se resuelven créditos CS vía single courses antes de marzo 2028. |
 | **Padova CogTech** (Università di Padova, Cognitive Science for Human-Centric Technologies) | Italia | **4** | Inglés | ★★★ — cognición + tecnología | Alta (acepta STEM y psicología) | Hedge accesible. Formato mayormente online resta peso para PhD. Ciclo 2027/28: 7 ene–7 mar 2027; €2,950/año. |
 | **Bologna AI** (Alma Mater Studiorum, MSc Artificial Intelligence) | Italia | bajo | Inglés (100%) | ★★★ — AI puro fuerte, fusión con psicología mínima | Baja sin remediar — bachelor fuera de clases elegibles (L-35 etc.) + API≥26/30 + CSCI≥18 CFU | **Probable descarte.** Admisión incierta + mal fit con CLT. Reabrir solo con remediación CS. |
@@ -107,7 +107,7 @@ Programas que conectan **interacción humano-AI, modelado computacional de la co
 
 > Sección B (creada 2026-11-20). Mismos criterios de geografía, admisión, idioma y timeline que la lista principal; el fit temático cambia a programas que unen AI/ML con neurociencia: neurociencia computacional, NeuroAI (AI inspirada en el cerebro y modelos de AI para entender el cerebro), modelado de redes neuronales biológicas, análisis de datos neurales con ML, BCI con componente de AI. Se descarta neuro molecular/celular/clínica sin componente computacional y ML puro sin vínculo con el cerebro. La columna de fit muestra dos ejes: **NeuroAI** (fit con esta sección) y **Tesis CLT×AI** (conexión con predictores psicológicos de colaboración humano-AI; secundario aquí). Un programa vive en una sola sección.
 >
-> **Viven en la lista principal pero también aplican a B:** cog-SUP NCIA, Mod4NeuCog, Cambridge MPhil NeuroAI and Intelligent Systems, Tübingen Neural & Behavioural Sciences, Trento AIS (Neurocognitive Architectures), Grenoble CNA, UvA Brain and Cognitive Sciences.
+> **Viven en la lista principal pero también aplican a B:** cog-SUP NCIA, Mod4NeuCog, Cambridge MPhil NeuroAI and Intelligent Systems, Tübingen Neural & Behavioural Sciences, Trento AIS (Neurocognitive Architectures), Grenoble CNA, UvA Brain and Cognitive Sciences, Milano HCAI (track NEURO-AI, coordinado por Pavia; agregado 2026-12-03).
 
 | Programa | País | Tier | Idioma | Fit temático (NeuroAI · tesis CLT×AI) | Feasibilidad admisión (perfil psicología) | Estatus / Notas |
 |---|---|---|---|---|---|---|
@@ -401,6 +401,21 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 - **Tübingen MSc Computational Neuroscience:** sin cambios (portal feb–31-mar; €1,500/semestre no-UE). **CMU MiNT-R:** deadline Fall 2027 aún no publicado (2026: 15-feb). **Sorbonne AIDA-Neuro** (descartado): se integra en otro máster desde 2026-27.
 - **Limitación:** WebFetch bloqueado en la sesión; datos vía extractos de búsqueda de páginas oficiales.
 
+**Cambios detectados en programas ya listados (2026-12-03)**
+
+*Sección A — AI + psicología*
+- **Milano HCAI — estructura de tracks:** la descripción 2026/27 lista tres curricula: **HYBRID AI / NEURO-AI / AI AND LAW** (el track NEURO-AI lo coordina UniPV y se orienta a neurociencias "clínicas y teóricas"). El documento hablaba de un track "Human-AI Interaction": verificar qué track contiene los cursos de interacción humano-AI. El folleto conjunto menciona **mínimo 30 ECTS** en disciplinas relevantes (matemáticas/informática, filosofía/psicología, biología, derecho) + inglés B2 certificado (≤3 años), sin examen de ingreso — confirmar contra el "12 CFU cuantitativos + 12 CFU psico" anotado. Por el track NEURO-AI se marca como "también aplica a B". Fuentes: https://www.unimi.it/en/education/master-programme/human-centered-artificial-intelligence · https://hcai.cdl.unimi.it/en/enrolment (folleto: https://cosp.orientamentounimi.it/wp-content/uploads/2025/06/INTER_LM_Human-centered_artificial_intelligence.pdf)
+- **Edinburgh Cognitive Science MSc:** la página oficial muestra "not currently accepting applications; applications for the next intake usually open in October" (los requisitos publicados ya son 2027-28). Revisar si abrió la ventana 2027-28. Fuente: https://study.ed.ac.uk/programmes/postgraduate-taught/108-cognitive-science
+- **cog-SUP NCIA:** sigue sin calendario 2027; la página de Sorbonne todavía muestra 1-mar-2026 (C1 de inglés requerido). **ENS-PSL Cogmaster:** sin cambios (14-ene a 24-feb-2027, sólo ingreso a M1).
+- **Sin programas nuevos** en Italia (Milano, Bologna, Messina, Trento, Sapienza, Trieste/SISSA, Pisa/Normale), Francia (Paris Cité, Sorbonne, PSL, Paris-Saclay, Grenoble), España, EE.UU./Canadá (sólo AI puro: UChicago MS Applied AI, Cornell AI online, Georgia Tech AI online) ni en el top-tier (UCL, Edinburgh, Cambridge, Oxford).
+
+*Sección B — AI + neurociencias*
+- **Cambridge MPhil NeuroAI (vive en A):** el deadline del ciclo oct-2027 es el **8-dic-2026** (en 5 días; irrelevante para Fall 2028 pero confirma el proxy ~inicios de dic-2027). La página del Cambridge Mind and Brain Institute lo anuncia como "Master's in NeuroAI". Fuente: https://www.postgraduate.study.cam.ac.uk/courses/directory/cvbsmpnis/apply
+- **CMU MiNT:** la página del programa lista deadlines **15-feb** (MiNT-R / MiNT-AS) y **30-abr** (sólo MiNT-A), sin precisar ciclo; colegiatura propia aún no publicada (proxy CMU MLD ~US$60k/año 2025-26). Fuente: https://www.cmu.edu/ni/academics/grad/programs/ms-neural-technologies
+- **CityU HK P100:** página 2027 sigue mostrando cierre 30-abr-2027 (sin cambios).
+- **Sin programas nuevos** de NeuroAI/comp-neuro en SISSA/Trieste (sólo el curriculum Neurosciences con UniTS, ya descartado), UCL/Gatsby (sólo PhD; deadline 2027 fue 9-nov-2026), Edinburgh (sólo MScR/PhD en Informatics), Champalimaud (sólo PhD INDP), McGill/Mila/UNIQUE (UNIQUE es beca, no grado), Australia (WSU Neuromorphic ya descartado).
+- **Limitación:** WebFetch bloqueado para los dominios universitarios (unimi.it, cmbi.cam.ac.uk); datos vía extractos de búsqueda de páginas oficiales.
+
 ---
 
 ## 8. Evaluados y descartados
@@ -528,6 +543,9 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | EdUHK — MSc in AI and Educational Technology (re-verificado) | China (Hong Kong) | Se confirma inglés y HK$230,500 (2027/28), pero exige bachelor en EdTech/estadística/CS/ingeniería "o equivalente" + programación previa; consultar mscait@eduhk.hk antes de reabrir. (2026-11-26) |
 | UAM — Máster en Sistemas Interactivos Inteligentes / UNIR — IA para la Ciencia del Comportamiento | España | UAM: informática, probablemente en español, sin orientación cognitiva; UNIR: título propio online no oficial. (2026-11-26) |
 | Erasmus Mundus 2027 (37 EMJM nuevos, p. ej. AISS Tallinn, MULTICOM Lund) / USA AI nuevos (UChicago MS Applied AI, Rice MAI, WashU AI Eng., UMD MS AI) | Varios / EE.UU. | Ninguno AI×cognición; AI puro. (2026-11-26) |
+| Bocconi — MSc Artificial Intelligence | Italia | AI puro sin componente cognitivo; los requisitos curriculares 2027-28 piden créditos MAT/INF/FIS/ING-INF (psicología no listada); ~€18,550/año. (2026-12-03) |
+| TU Dublin MSc Human-Centred AI Technologies (nuevo, nov-2026) / Glasgow MSc HCI (nuevo) / St Andrews MSc HCI | Irlanda / Reino Unido | Fuera de la geografía base y no top-tier global en cog-sci/AI-cognición; HCI/HCAI profesionalizante. (2026-12-03) |
+| Cornell Bowers — dos MS en AI online (Fall 2027) / Georgia Tech MS AI online (nuevo) | EE.UU. | AI puro, online, sin componente cognitivo/psicológico. (2026-12-03) |
 
 > Todas las filas anteriores se evaluaron para la **sección A** (AI + psicología). *UPF Master in Brain and Cognition* se retiró de esta tabla: se reevaluó y vive ahora en la sección B.
 
@@ -557,6 +575,9 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | UAM — Máster en Neurociencia y Neurotecnología (nuevo, 60 ECTS) | España | En español fuera de MX/AR (criterio 4). Tiene comp-neuro e IA para neurotecnología, ~€5,079 no-UE: reabrir si se relaja el idioma. (2026-11-26) |
 | Miami / Utah — MS Neural Engineering; WashU PhD Neuroengineering (nuevo 2027) | EE.UU. | Ingeniería biomédica con compuerta de ingeniería y poca AI/cognición; WashU es doctorado. (2026-11-26) |
 | UNE — Master of Neuroscience (online) | Australia | Online, sin componente computacional. (2026-11-26) |
+| PolyU — MSc Language Neuroscience and Neurotechnology (nuevo 2027/28, "subject to approval") | China (Hong Kong) | Neurociencia del lenguaje + neurotecnología clínica/asistiva (riders opcionales); AI/ML no es núcleo (sólo intro a BCI); requisitos académicos no publicados; HK$9,000/crédito (~HK$280k). Reabrir si confirma componente ML y acepta psicología. (2026-12-03) |
+| UCM — Máster en Neurociencia (Complutense) | España | Itinerarios Neurobiología / Clínica / Cognitiva, sin componente computacional ni AI; docencia mayormente en castellano. (2026-12-03) |
+| UNE — Master of Neuroscience and Education / Neuroscience and Business (2027) | Australia | Online, sin componente computacional/AI. (2026-12-03) |
 | EdUHK MSc Educational Neuroscience | China (Hong Kong) | Instrucción en putonghua; sin componente computacional/AI. (2026-11-26) |
 | China continental B: Fudan ISTBI, BNU Cognitive Neuroscience (State Key Lab), SUSTech, Westlake | China | Sin maestría en inglés (ISTBI sólo summer school/investigación; BNU en chino con HSK 5; SUSTech sólo BME; Westlake pide bachelor afín). (2026-11-26) |
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "programs": [
     {
       "id": "cogsup-ncia",
@@ -67,12 +67,13 @@
       "fit": 2,
       "admission": "Alta",
       "status": "Safety de admisión",
-      "notes": "Track Human-AI Interaction; orientación profesionalizante. Barato. Señal de investigación más débil.",
+      "notes": "Tracks 2026/27: HYBRID AI / NEURO-AI (coordinado por Pavia) / AI AND LAW; verificar qué track concentra interacción humano-AI. Admisión: mínimo 30 ECTS en disciplinas relevantes (mate/informática, filosofía/psicología, biología, derecho) + inglés B2, sin examen (confirmar). Orientación profesionalizante. Barato. Señal de investigación más débil. También aplica a B por el track NEURO-AI.",
       "url": "https://www.unimi.it/en/education/master-programme/human-centered-artificial-intelligence",
       "deadline": "Ciclo 2026/27: no-UE con visa hasta 30 abr; proxy 2028: antes del 30-abr-2028",
       "tuition": "",
       "labs": "",
-      "reviewed": true
+      "reviewed": true,
+      "alsoB": true
     },
     {
       "id": "trento-ais",
@@ -1790,6 +1791,42 @@
       "name": "China continental B: Fudan ISTBI, BNU Cognitive Neuroscience (State Key Lab), SUSTech, Westlake",
       "country": "China",
       "reason": "Sin maestría en inglés (ISTBI sólo summer school/investigación; BNU en chino con HSK 5; SUSTech sólo BME; Westlake pide bachelor afín). (2026-11-26)",
+      "section": "B"
+    },
+    {
+      "name": "Bocconi — MSc Artificial Intelligence",
+      "country": "Italia",
+      "reason": "AI puro; requisitos 2027-28 piden créditos MAT/INF/FIS/ING-INF (psicología no listada); ~€18,550/año. (2026-12-03)",
+      "section": "A"
+    },
+    {
+      "name": "TU Dublin MSc Human-Centred AI Technologies (nuevo) / Glasgow MSc HCI (nuevo) / St Andrews MSc HCI",
+      "country": "Irlanda / Reino Unido",
+      "reason": "Fuera de geografía base y no top-tier global; HCI/HCAI profesionalizante. (2026-12-03)",
+      "section": "A"
+    },
+    {
+      "name": "Cornell Bowers — MS en AI online (Fall 2027) / Georgia Tech MS AI online",
+      "country": "EE.UU.",
+      "reason": "AI puro, online, sin componente cognitivo. (2026-12-03)",
+      "section": "A"
+    },
+    {
+      "name": "PolyU — MSc Language Neuroscience and Neurotechnology (nuevo 2027/28, sujeto a aprobación)",
+      "country": "China (Hong Kong)",
+      "reason": "Neuro del lenguaje + neurotecnología clínica; AI/ML no es núcleo; requisitos no publicados. Reabrir si confirma ML y psicología. (2026-12-03)",
+      "section": "B"
+    },
+    {
+      "name": "UCM — Máster en Neurociencia (Complutense)",
+      "country": "España",
+      "reason": "Neurobiología/clínica/cognitiva sin componente computacional ni AI; mayormente en castellano. (2026-12-03)",
+      "section": "B"
+    },
+    {
+      "name": "UNE — Master of Neuroscience and Education / and Business (2027)",
+      "country": "Australia",
+      "reason": "Online, sin componente computacional/AI. (2026-12-03)",
       "section": "B"
     }
   ],
