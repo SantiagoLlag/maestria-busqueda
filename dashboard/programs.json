@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "programs": [
     {
       "id": "cogsup-ncia",
@@ -14,7 +14,7 @@
       "status": "Top prioridad",
       "notes": "Lab MOCAH/LIP6 (Bouchet), curso Human-AI Interactions, ML real (Sigaud RL, Gallinari AMAL). Contactar a Bouchet/Khamassi antes de aplicar.",
       "url": "",
-      "deadline": "Ciclo 2026: 1 de marzo; 2027 sin publicar (proxy 2028: ~1 mar)",
+      "deadline": "2027-28: 1-dic-2026 a 1-mar-2027 (apply.cog-sup.fr; respuesta antes del 31-mar; aplicar temprano). Proxy Fall 2028: dic-2027–mar-2028",
       "tuition": "",
       "labs": "MOCAH/LIP6 (Bouchet), Khamassi",
       "reviewed": true,
@@ -51,7 +51,7 @@
       "status": "Nuevo · verificar en sitio oficial",
       "notes": "Acepta psicología; exige programación + ~30 ECTS de matemáticas (cubiertos por transcript ITAM). Oferta típica pide primera clase. IELTS 7.0 / TOEFL 100.",
       "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/108-cognitive-science",
-      "deadline": "31 de marzo (ciclo 2027, ed.ac.uk); requisitos 2028-29 salen oct 2027",
+      "deadline": "Entrada sep-2027: abrió oct-2026, cortes 31-mar y 31-may-2027. Proxy Fall 2028: abre oct-2027, aplicar antes del 31-mar-2028",
       "tuition": "Sin verificar (agregadores: £22,705–£45,410/año)",
       "labs": "Informatics + PPLS, Centre for Cognitive Science",
       "reviewed": true
@@ -453,7 +453,7 @@
       "status": "Propuesto · sin revisar",
       "notes": "Único track de learning sciences en inglés encontrado en Francia — combinar con el track Digital Sciences para el eje \"building con AI\". ⚠️ el marketing del programa enfatiza sostenibilidad/salud planetaria más que EdTech — verificar directamente que el contenido ML/DL sea sustancial antes de comprometerse. Deadline 2026: 28 ene–30 mar (proxy 2028 similar). Tuition €254+€105 CVEC (re-verificar, ver notas transversale  [2026-11-19] La paridad de cuotas para internacionales (€254) queda en riesgo por el decreto francés de mayo 2026.",
       "url": "",
-      "deadline": "",
+      "deadline": "2027-28: 28-ene a 30-mar-2027 (eCandidat), entrevistas 26–27-abr, resultados 3–8-may. Proxy 2028: fin ene–fin mar-2028",
       "tuition": "",
       "labs": "",
       "reviewed": false
@@ -757,8 +757,8 @@
       "language": "Inglés",
       "fit": 3,
       "admission": "Alta — psicología es el perfil natural",
-      "status": "Nuevo · sin revisar",
-      "notes": "32 puntos. Ciencia cognitiva aplicada al aprendizaje (terreno de CLT); áreas de enfoque: Cognition and Learning, Intelligent Technologies. Building/ML limitado; costo muy alto. Faculty por verificar. Datos vía búsqueda sobre páginas oficiales (sitio no accesible desde la sesión).",
+      "status": "⚠️ Posible cierre — verificar (2026-12-10)",
+      "notes": "32 puntos. Ciencia cognitiva aplicada al aprendizaje (terreno de CLT); áreas de enfoque: Cognition and Learning, Intelligent Technologies. Building/ML limitado; costo muy alto. Faculty por verificar. Datos vía búsqueda sobre páginas oficiales (sitio no accesible desde la sesión). ⚠️ 2026-12-10: se reporta aviso de \"discontinued / no acepta solicitudes\" en la página del programa; verificación cruzada no concluyente (el aviso hallado era del ciclo 2024 y el catálogo 2025-26 lo lista). Confirmar con HUDadmission@tc.columbia.edu.",
       "url": "https://www.tc.columbia.edu/human-development/cognitive-studies-in-education/degrees--requirements/cognitive-science-in-education-ma",
       "deadline": "Prioridad 15 ene 2027, final 1 abr 2027 → proxy 2028: ~15 ene / 1 abr",
       "tuition": "US$2,216/punto (2026-27) × 32 ≈ US$70.9k + US$538/término + NYC",
@@ -1828,6 +1828,60 @@
       "country": "Australia",
       "reason": "Online, sin componente computacional/AI. (2026-12-03)",
       "section": "B"
+    },
+    {
+      "name": "Rice — Master of HCI and Human Factors (MHCIHF)",
+      "country": "EE.UU.",
+      "reason": "Labs relevantes (Byrne ACT-R, Chen human-AI), pero profesional sin tesis y sin AI/ML; ~US$35k/año. (2026-12-10)",
+      "section": "A"
+    },
+    {
+      "name": "Minnesota — MS in Cognitive Science",
+      "country": "EE.UU.",
+      "reason": "0 estudiantes en el MS: parece sólo en ruta al PhD; reabrir si hay admisión directa. (2026-12-10)",
+      "section": "A"
+    },
+    {
+      "name": "UCL — Mind and Machine Initiative (MPhil/PhD)",
+      "country": "Reino Unido",
+      "reason": "Fit excelente pero es vía doctoral: lead para el PhD posterior. (2026-12-10)",
+      "section": "A"
+    },
+    {
+      "name": "Radboud — MSc AI, Human Centered Intelligent Systems",
+      "country": "Países Bajos",
+      "reason": "Exige bachelor en AI o pre-máster. (2026-12-10)",
+      "section": "A"
+    },
+    {
+      "name": "AI nuevos 2027: UC Berkeley MAIML, UC Irvine MS Applied AI, Memorial MAI, WSU/Macquarie/Deakin MAI",
+      "country": "EE.UU. / Canadá / Australia",
+      "reason": "AI puro sin componente cognitivo. (2026-12-10)",
+      "section": "A"
+    },
+    {
+      "name": "UCL — Brain and Mind Sciences MSc",
+      "country": "Reino Unido",
+      "reason": "Neurociencia general sin núcleo de AI/ML. (2026-12-10)",
+      "section": "B"
+    },
+    {
+      "name": "ETH/UZH — Interdisciplinary Brain Sciences",
+      "country": "Suiza",
+      "reason": "Neuro biomédica/clínica para ciencias naturales; sin AI. (2026-12-10)",
+      "section": "B"
+    },
+    {
+      "name": "Radboud — MSc AI ML & Neural Computing / Donders Neurophysics",
+      "country": "Países Bajos",
+      "reason": "Exige bachelor en AI (o pre-máster) o física. (2026-12-10)",
+      "section": "B"
+    },
+    {
+      "name": "Exeter MSc Neuroscience (Data Science) / Sheffield MSc AI for Life Sciences",
+      "country": "Reino Unido",
+      "reason": "Fuera de geografía base y no top-tier. (2026-12-10)",
+      "section": "B"
     }
   ],
   "neuro": [
@@ -1884,7 +1938,7 @@
       "notes": "El M2 CNS es teoría + modelado por proyectos. Entrada por M1 (2 años). Desde México la ruta probable es Études en France (Campus France), con plazos más tempranos que MonMaster. Sitio oficial no accesible desde la sesión: verificar.",
       "url": "https://masterneuro.univ-lyon1.fr/m2-cns/",
       "deadline": "M1 2026: 17 feb–16 mar (MonMaster). Proxy 2028: dic 2027–mar 2028 (Études en France antes)",
-      "tuition": "Derechos diferenciados no-UE ≈€3,941/año (exención en Lyon 1 sin verificar). Eiffel bloqueado; SECIHTI",
+      "tuition": "Derechos diferenciados no-UE ≈€3,941/año (exención en Lyon 1 sin verificar). Eiffel bloqueado; SECIHTI · Becas Lyon Neuro Graduate School para internacionales (~€1,000/mes × 10 meses; convocatoria previa cerró 23-ene-2026; confirmar que cubre CNS)",
       "labs": "Jérémie Mattout, Matteo di Volo (coordinadores M2 CNS); CRNL",
       "reviewed": false
     },
@@ -1902,7 +1956,7 @@
       "status": "Nuevo · condicional",
       "notes": "Núcleo NeuroAI genuino (machine learning para neurociencia, modelos de redes). 15 plazas/año. Parece renombre del MSc Neural Information Processing (handbook 'CN'); confirmar. Distinto del MSc Neural & Behavioural Sciences (ya en la lista principal).",
       "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computational-neuroscience-master/",
-      "deadline": "31 mar (semestre de invierno). Proxy 2028: 31 mar 2028",
+      "deadline": "Universidad: 31-mar (invierno); DAAD reporta 15-ene → planear con 15-ene hasta confirmar",
       "tuition": "€1,500/semestre no-UE (Baden-Württemberg). Becas: DAAD, SECIHTI",
       "labs": "Jakob Macke, Matthias Bethge, Philipp Berens, Peter Dayan (MPI)",
       "reviewed": false
@@ -1940,7 +1994,7 @@
       "status": "Nuevo · condicional (supervisor)",
       "notes": "Estipendio garantizado (no se permite autofinanciarse): la opción B mejor financiada. El contenido NeuroAI depende del supervisor; la vía realista a faculty afiliado a Mila (p. ej. Blake Richards — afiliación por confirmar). Contactar supervisores en 2027.",
       "url": "https://www.mcgill.ca/ipn/prospective/admission-requirements",
-      "deadline": "Internacionales, otoño: 15 ene. Proxy 2028: 15 ene 2028 (supervisor asegurado antes)",
+      "deadline": "Internacional 15-ene (abre 15-sep); supervisor confirmado antes de su propio corte; IELTS 6.5",
       "tuition": "Financiado: estipendio mínimo garantizado (monto internacional 2026-27 no recuperado)",
       "labs": "Computational Neuroscience en IPN; faculty con afiliación Mila (verificar)",
       "reviewed": false
