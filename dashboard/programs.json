@@ -1882,6 +1882,18 @@
       "country": "Reino Unido",
       "reason": "Fuera de geografía base y no top-tier. (2026-12-10)",
       "section": "B"
+    },
+    {
+      "name": "BU Wheelock — EdM in AI & Education (nuevo)",
+      "country": "EE.UU.",
+      "reason": "Online/part-time para educadores ($30k, sin mérito); práctico, sin pipeline de investigación ni componente CLT. (2026-12-10, 2ª corrida)",
+      "section": "A"
+    },
+    {
+      "name": "cog-SUP — track LING (Computational Linguistics & AI)",
+      "country": "Francia",
+      "reason": "M1 no lista psicología como licenciatura de entrada; fit CLT×AI marginal. NCIA ya en lista. (2026-12-10, 2ª corrida)",
+      "section": "A"
     }
   ],
   "neuro": [

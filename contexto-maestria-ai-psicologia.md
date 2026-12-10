@@ -438,6 +438,20 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 - **Sin cambios:** CityU HK P100 (6-nov-2026 / 30-abr-2027), CMU MiNT (2027 aún no publicado), BCCN Berlin (confirmar si mantiene 15-abr en 2027), uOttawa.
 - **Limitación:** WebFetch bloqueado por DNS para dominios universitarios (cam.ac.uk, ed.ac.uk, unibo.it, unimi.it, tc.columbia.edu, polyu.edu.hk); todo vía extractos de búsqueda de páginas oficiales.
 
+**Cambios detectados en programas ya listados (2026-12-10, 2ª corrida — manual)**
+
+*Sección A — AI + psicología*
+- **Sin programas nuevos.** Búsquedas de anuncios recientes (EE.UU., Canadá, Australia, España, México/Argentina, Italia "nuova istituzione 2027/28", Francia "nouveau master 2027", ETH/EPFL) sólo devolvieron programas ya evaluados o AI puro (Rice MAI, WashU AI Engineering, UMD MS AI, UChicago MS Applied AI, Cornell online — ya cubiertos o del mismo tipo que los descartados).
+- **ENS-PSL Cogmaster:** PSL sigue mostrando candidaturas **14-ene a 24-feb-2027, sólo M1** (sin cambio; confirma que no hay entrada directa a M2 para externos en este ciclo). Fuente: https://www.psl.eu/formation/choisir-une-formation/master/sciences-cognitives/
+- **UCL CDS:** sin página 2027/28 visible; 2026/27 overseas £39,200; el 22-mar-2027 sigue sólo en agregador (sin cambio). Fuente: https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/cognitive-and-decision-sciences-msc-2026
+- **Milano HCAI (pista, sin verificar):** UniMi lista para 2027 el curso "Neuromorphic Computing for AI Solutions and Neuro-Robotics"; probablemente pertenece al track NEURO-AI de HCAI o a AI4ST (ya descartado) — confirmar al abrir el manifesto 2027. Fuente: https://www.unimi.it/en/education/degree-programme-courses/2027/neuromorphic-computing-ai-solutions-and-neuro-robotics-0
+- **Groningen "Human-Machine Communication":** aparece en agregadores, pero es el nombre anterior del MSc Computational Cognitive Science (ya descartado); no se re-evalúa.
+
+*Sección B — AI + neurociencias*
+- **Sin programas nuevos.** Se confirmó que no hay maestría NeuroAI nueva para 2027 en Europa continental, Canadá, China o Australia; los resultados fueron Cambridge MPhil NeuroAI (ya en A, cerrado 8-dic-2026), CityU P100 (ya en B), European Master in Neurotechnology, Nottingham, Sheffield, Western Sydney Neuromorphic (ya descartados).
+- **Champalimaud (sólo PhD INDP, descartado en B):** la convocatoria 2027 corre **16-nov a 30-dic-2026** (antes se anotaba ~31-ene); entrevistas feb-2027, inicio sep-2027. Proxy para 2028: ~mediados nov–fin dic-2027. Relevante sólo si se considera saltar directo a PhD. Fuente: https://fchampalimaud.org/education/research
+- **Limitación:** WebFetch bloqueado por DNS para bu.edu y unimi.it en esta corrida; datos vía extractos de búsqueda de páginas oficiales.
+
 ---
 
 ## 8. Evaluados y descartados
@@ -573,6 +587,8 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | UCL — The Mind and Machine Initiative (MPhil/PhD) | Reino Unido | Fit excelente (human-AI, modelado computacional; Sharot, Fleming), pero es vía doctoral, no maestría terminal: **lead para el PhD posterior**. https://www.ucl.ac.uk/study/prospective-students/graduate/courses/mind-and-machine-initiative-mphilphd (2026-12-10) |
 | Radboud — MSc AI, especialización Human Centered Intelligent Systems | Países Bajos | Exige bachelor en AI o afín; psicología requiere pre-máster (2 años extra). Mismo veredicto que Radboud CCS. (2026-12-10) |
 | USA/Canadá/Australia AI nuevos 2027: UC Berkeley Master of AI & ML, UC Irvine MS Applied AI, Memorial Master of AI, Western Sydney / Macquarie / Deakin Master of AI | EE.UU. / Canadá / Australia | AI puro sin componente cognitivo. (2026-12-10) |
+| BU Wheelock — EdM in AI & Education (nuevo, 2026) | EE.UU. | Online/part-time para educadores en ejercicio ($30k, sin ayuda por mérito); práctico, sin pipeline de investigación ni componente cognitivo/CLT explícito. Fuente: https://www.bu.edu/wheelock/degree-program/ai-education/edm-in-ai-education/ (2026-12-10, 2ª corrida) |
+| cog-SUP — track LING (Computational Linguistics and AI, Paris Cité/Sorbonne) | Francia | M1 exige licenciatura en biología, matemáticas, física, informática o lingüística (psicología no listada); fit con CLT×AI marginal (lingüística computacional). NCIA ya está en la lista. Fuente: https://u-paris.fr/110391-2/ (2026-12-10, 2ª corrida) |
 
 > Todas las filas anteriores se evaluaron para la **sección A** (AI + psicología). *UPF Master in Brain and Cognition* se retiró de esta tabla: se reevaluó y vive ahora en la sección B.
 
