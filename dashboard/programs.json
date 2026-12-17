@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "programs": [
     {
       "id": "cogsup-ncia",
@@ -29,9 +29,9 @@
       "tier": 1,
       "language": "Inglés (algo de francés)",
       "fit": 4,
-      "admission": "Alta pero muy selectiva (~40 plazas M2)",
+      "admission": "Alta pero muy selectiva (50 plazas M1; sin entrada externa a M2)",
       "status": "Top prioridad",
-      "notes": "⚠️ 2026-11-12: PSL indica que el PhD Track de Cognitive Sciences NO reabre para entrada 2027; convocatoria 2028 sin información — hito del 11-dic-2027 en riesgo. Ruta base: admisión regular al M1 (ciclo 2027: 14 ene–24 feb). Requiere muestra escrita de investigación.  [2026-11-19] No-UE que ingresen desde sept 2027 pagan cuota diferenciada (~€3,950/año): ENS ya no exenta a todos. M1 2027: candidaturas 14 ene–24 feb 2027.",
+      "notes": "⚠️ 2026-11-12: PSL indica que el PhD Track de Cognitive Sciences NO reabre para entrada 2027; convocatoria 2028 sin información — hito del 11-dic-2027 en riesgo. Ruta base: admisión regular al M1 (ciclo 2027: 14 ene–24 feb). Requiere muestra escrita de investigación.  [2026-11-19] No-UE que ingresen desde sept 2027 pagan cuota diferenciada (~€3,950/año): ENS ya no exenta a todos. M1 2027: candidaturas 14 ene–24 feb 2027. · 2026-12-17: PSL confirma 50 plazas M1, candidaturas 14-ene a 24-feb-2027; colegiatura no-UE 2027-28 se fija por decreto.",
       "url": "https://psl.eu/en/education/cognitive-science",
       "deadline": "2027: 14-ene a 24-feb-2027 (página PSL; la del máster dice TBA). Proxy 2028: ene–feb 2028",
       "tuition": "Desde el intake 2027 ENS-PSL ya no exime a no-UE (Décret 2026-385): ~€3,950/año + €105 CVEC (tarifa 2026-27). Eiffel bloqueado.",
@@ -67,7 +67,7 @@
       "fit": 2,
       "admission": "Alta",
       "status": "Safety de admisión",
-      "notes": "Tracks 2026/27: HYBRID AI / NEURO-AI (coordinado por Pavia) / AI AND LAW; verificar qué track concentra interacción humano-AI. Admisión: mínimo 30 ECTS en disciplinas relevantes (mate/informática, filosofía/psicología, biología, derecho) + inglés B2, sin examen (confirmar). Orientación profesionalizante. Barato. Señal de investigación más débil. También aplica a B por el track NEURO-AI.",
+      "notes": "Tracks 2026/27: HYBRID AI / NEURO-AI (coordinado por Pavia) / AI AND LAW; verificar qué track concentra interacción humano-AI. Admisión: mínimo 30 ECTS en disciplinas relevantes (mate/informática, filosofía/psicología, biología, derecho) + inglés B2, sin examen (confirmar). Orientación profesionalizante. Barato. Señal de investigación más débil. También aplica a B por el track NEURO-AI. · 2026-12-17: catálogo 2027 incluye 'Workshop: Neuromorphic and Neurorobotics' (track NEURO-AI, probable); ciclo 2026/27 abrió 22-ene, no-UE visa 30-abr.",
       "url": "https://www.unimi.it/en/education/master-programme/human-centered-artificial-intelligence",
       "deadline": "Ciclo 2026/27: no-UE con visa hasta 30 abr; proxy 2028: antes del 30-abr-2028",
       "tuition": "",
@@ -1894,6 +1894,54 @@
       "country": "Francia",
       "reason": "M1 no lista psicología como licenciatura de entrada; fit CLT×AI marginal. NCIA ya en lista. (2026-12-10, 2ª corrida)",
       "section": "A"
+    },
+    {
+      "name": "Utrecht — MSc Human-Computer Interaction",
+      "country": "Países Bajos",
+      "reason": "Fuera de geografía; no top-tier en cog-sci; psicología general no listada. (2026-12-17)",
+      "section": "A"
+    },
+    {
+      "name": "Sussex — MSc Advanced AI / AI and Adaptive Systems",
+      "country": "Reino Unido",
+      "reason": "No top-tier; cog-sci sólo como optativa. (2026-12-17)",
+      "section": "A"
+    },
+    {
+      "name": "Leiden — MSc Psychology (research) / Data Science in Psychology",
+      "country": "Países Bajos",
+      "reason": "Fuera de geografía; sin eje human-AI. (2026-12-17)",
+      "section": "A"
+    },
+    {
+      "name": "ACU Master of AI / Brock especialización AI (MSc CS)",
+      "country": "Australia / Canadá",
+      "reason": "AI técnico; compuerta CS. (2026-12-17)",
+      "section": "A"
+    },
+    {
+      "name": "PolyU — MSc AI for TESOL (2027)",
+      "country": "China (Hong Kong)",
+      "reason": "AI para enseñanza de inglés; fit CLT×AI marginal. (2026-12-17)",
+      "section": "A"
+    },
+    {
+      "name": "ELTE — MSc Computational and Cognitive Neuroscience",
+      "country": "Hungría",
+      "reason": "Fuera de geografía; no top-tier; C1 oral. (2026-12-17)",
+      "section": "B"
+    },
+    {
+      "name": "Maastricht / Bremen / FU Berlin MCNB (neurociencia)",
+      "country": "Países Bajos / Alemania",
+      "reason": "Fuera de geografía; sin núcleo AI/ML. (2026-12-17)",
+      "section": "B"
+    },
+    {
+      "name": "FAU — Graduate Certificate in Computational Neuroscience",
+      "country": "EE.UU.",
+      "reason": "Certificado, no maestría. (2026-12-17)",
+      "section": "B"
     }
   ],
   "neuro": [

@@ -452,6 +452,22 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 - **Champalimaud (sólo PhD INDP, descartado en B):** la convocatoria 2027 corre **16-nov a 30-dic-2026** (antes se anotaba ~31-ene); entrevistas feb-2027, inicio sep-2027. Proxy para 2028: ~mediados nov–fin dic-2027. Relevante sólo si se considera saltar directo a PhD. Fuente: https://fchampalimaud.org/education/research
 - **Limitación:** WebFetch bloqueado por DNS para bu.edu y unimi.it en esta corrida; datos vía extractos de búsqueda de páginas oficiales.
 
+**Cambios detectados en programas ya listados (2026-12-17)**
+
+*Sección A — AI + psicología*
+- **Sin programas nuevos.** Las búsquedas de anuncios recientes (EE.UU., Canadá, Australia, España, México/Argentina, Italia, Francia, China/HK, top-tier europeo) sólo devolvieron AI puro (UChicago, Rice, WashU, Cornell online, ACU), programas ya evaluados o maestrías fuera de geografía sin nivel top-tier (ver descartes 2026-12-17).
+- **ENS-PSL Cogmaster:** la página PSL confirma **50 plazas en M1**, candidaturas **14-ene a 24-feb-2027** (23:59 CET), sólo M1 (sin entrada externa a M2), y que la colegiatura no-UE 2027-28 "se fijará por decreto". Antes se anotaban ~40 plazas en M2. Fuente: https://www.psl.eu/formation/choisir-une-formation/master/sciences-cognitives/
+- **Milano HCAI:** el curso "Workshop: Neuromorphic and Neurorobotics" (2º año) ya aparece en el catálogo 2027 de UniMi. Esto resuelve, con probabilidad alta, la pista del 2026-12-10: pertenece al track NEURO-AI (tutores Casellato y Caverzasi, UNIPV). La ventana 2026/27 abrió el **22-ene-2026**, con deadline no-UE con visa el **30-abr-2026**. Proxy 2028: fin de ene a 30-abr-2028. El manifesto 2027 existe, pero no fue legible (DNS bloqueado). Fuentes: https://www.unimi.it/en/education/degree-programme-courses/2027/workshop-neuromorphic-and-neurorobotics · https://hcai.cdl.unimi.it/en/enrolment
+- **Trento Cognitive Science (y AIS):** la convocatoria 2027/28 aún no se publica. Dato del ciclo 2026/27 para calibrar: deadline no-UE residente en el extranjero **4-mar-2026**, 80 plazas (35 reservadas a no-UE en el extranjero) y colegiatura no-UE ligada al puntaje de selección. Proxy 2028: ~inicios de mar-2028. Fuente: https://corsi.unitn.it/sites/cds/files/2025-12/admission-call-master-cognitive-science-26-27.pdf
+- **UCL CDS:** la página oficial ya rotula las cuotas "for 2027/28 entrants", aunque las cifras no aparecen en los extractos. El depósito overseas es el 10% de la colegiatura del 1er año. Un agregador da 22-mar-2027 y £40,800 (sin confirmar). Fuente: https://www.ucl.ac.uk/study/prospective-students/graduate/courses/cognitive-and-decision-sciences-msc
+- **Cambridge MPhil NeuroAI (también aplica a B):** el portal está cerrado para el ciclo oct-2027 y "reabre a inicios de septiembre". Requisito: UK 2:1 y un statement de 300 palabras. Proxy Fall 2028: sep a inicios de dic-2027. Fuente: https://www.postgraduate.study.cam.ac.uk/courses/directory/cvbsmpnis/apply
+- **Sin cambios visibles:** cog-SUP NCIA (la ventana 1-dic-2026 a 1-mar-2027 sigue vigente), Bologna AI y Digital Minds (convocatoria no-UE 2027/28 no visible), Mod4NeuCog (patrón histórico: deadline 15-jun; 2027 no publicado), Edinburgh, AIRE, Padova CogTech.
+
+*Sección B — AI + neurociencias*
+- **Sin programas nuevos.** No hay maestría NeuroAI nueva para 2027/28 en la geografía base. Los únicos resultados "nuevos" fueron un certificado (FAU) o programas fuera de geografía que no son top-tier (ELTE, Maastricht, Bremen); ver descartes B 2026-12-17.
+- **Sin cambios** en UPF Brain and Cognition, Radboud/Donders, Lyon 1 CNS, Tübingen, BCCN Berlin, McGill IPN, CMU MiNT, CityU P100 (sigue anunciado como "new programme highlight" en la lista 2027/28) y uOttawa.
+- **Limitación:** WebFetch bloqueado por DNS para apps.unimi.it y educationnewscanada.com. Todos los datos se obtuvieron de extractos de búsqueda de páginas oficiales.
+
 ---
 
 ## 8. Evaluados y descartados
@@ -589,6 +605,11 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | USA/Canadá/Australia AI nuevos 2027: UC Berkeley Master of AI & ML, UC Irvine MS Applied AI, Memorial Master of AI, Western Sydney / Macquarie / Deakin Master of AI | EE.UU. / Canadá / Australia | AI puro sin componente cognitivo. (2026-12-10) |
 | BU Wheelock — EdM in AI & Education (nuevo, 2026) | EE.UU. | Online/part-time para educadores en ejercicio ($30k, sin ayuda por mérito); práctico, sin pipeline de investigación ni componente cognitivo/CLT explícito. Fuente: https://www.bu.edu/wheelock/degree-program/ai-education/edm-in-ai-education/ (2026-12-10, 2ª corrida) |
 | cog-SUP — track LING (Computational Linguistics and AI, Paris Cité/Sorbonne) | Francia | M1 exige licenciatura en biología, matemáticas, física, informática o lingüística (psicología no listada); fit con CLT×AI marginal (lingüística computacional). NCIA ya está en la lista. Fuente: https://u-paris.fr/110391-2/ (2026-12-10, 2ª corrida) |
+| Utrecht — MSc Human-Computer Interaction (research master, Informática + Psicología) | Países Bajos | Fuera de la geografía base y Utrecht no es top-tier global en cog-sci/AI-cognición. La admisión lista "Human Factors Psychology" pero no psicología general (bachelor de investigación + equivalencia). Fuente: https://www.uu.nl/en/masters/human-computer-interaction (2026-12-17) |
+| Sussex — MSc Advanced Artificial Intelligence / MSc AI and Adaptive Systems (2027) | Reino Unido | No es top-tier global; son maestrías de AI con cognitive science sólo como optativa ("Current Issues in Cognitive Science"). Fuente: https://www.sussex.ac.uk/study/masters/courses/advanced-artificial-intelligence-msc (2026-12-17) |
+| Leiden — MSc Psychology (research) / especialización Data Science in Psychology | Países Bajos | Fuera de geografía y no top-tier en AI-cognición. Las especializaciones (clínica, cog-neuro, desarrollo, social) no tienen eje de AI; Data Science in Psychology es metodología, no human-AI. Fuente: https://www.universiteitleiden.nl/en/education/study-programmes/master/psychology/data-science-in-psychology (2026-12-17) |
+| ACU — Master of Artificial Intelligence (2027, unidad "Human-Centred and Responsible AI") / Brock — especialización AI en MSc Computer Science (dic-2026) | Australia / Canadá | AI técnico, con la cognición sólo como disciplina de ingreso o con un enfoque ético; Brock es una especialización dentro de un MSc de CS (compuerta CS). (2026-12-17) |
+| PolyU — MSc AI for Teaching English to Speakers of Other Languages (sep-2027) | China (Hong Kong) | AI aplicada a la enseñanza del inglés; fit con CLT×AI marginal y sin línea de investigación en cognición ni ML. Fuente: https://www.polyu.edu.hk/engl/study/taught-postgraduate-programme/master-of-science-in-ai-for-teaching-english-to-speakers-of-other-languages-2728/ (2026-12-17) |
 
 > Todas las filas anteriores se evaluaron para la **sección A** (AI + psicología). *UPF Master in Brain and Cognition* se retiró de esta tabla: se reevaluó y vive ahora en la sección B.
 
@@ -627,6 +648,9 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | ETH/UZH — Joint Master Interdisciplinary Brain Sciences | Suiza | Neurociencia biomédica/clínica para bachelors de ciencias naturales; sin eje de AI. (2026-12-10) |
 | Radboud — MSc AI, especialización Machine Learning & Neural Computing / Donders Neurophysics | Países Bajos | AI: exige bachelor en AI o pre-máster; Neurophysics exige física. (2026-12-10) |
 | Exeter MSc Neuroscience (Data Science) / Sheffield MSc AI for Life Sciences (2027) | Reino Unido | Fuera de la geografía base y no top-tier global; Sheffield con fit marginal. (2026-12-10) |
+| ELTE — MSc Computational and Cognitive Neuroscience | Hungría | Fuera de geografía y no top-tier global. Además exige C1 oral y, en la práctica, prioriza egresados de psicología de ELTE. Fuente: https://ppk.elte.hu/en/computational-and-cognitive-neuroscience-msc (2026-12-17) |
+| Maastricht — MSc Psychology (Cognitive Neuroscience) / Cognitive and Clinical Neuroscience / Bremen MSc Neurosciences / FU Berlin MCNB | Países Bajos / Alemania | Fuera de la geografía base y no top-tier global; neurociencia cognitiva o clínica sin núcleo de AI/ML (BCCN Berlin ya cubre Berlín en B). (2026-12-17) |
+| FAU — Graduate Certificate in Computational Neuroscience (primavera 2027) | EE.UU. | Es un certificado para estudiantes ya inscritos en FAU, no una maestría. Fuente: https://www.fau.edu/news/2026/computationalneurosciencecertificate/ (2026-12-17) |
 
 ---
 
