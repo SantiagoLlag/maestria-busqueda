@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "programs": [
     {
       "id": "cogsup-ncia",
@@ -1941,6 +1941,36 @@
       "name": "FAU — Graduate Certificate in Computational Neuroscience",
       "country": "EE.UU.",
       "reason": "Certificado, no maestría. (2026-12-17)",
+      "section": "B"
+    },
+    {
+      "name": "Goethe Frankfurt — MA AI and Digital Technology in Learning and Instruction",
+      "country": "Alemania",
+      "reason": "Fuera de geografía y no top-tier; fit fuerte (psicología + learning sciences + AI, inglés). Reabrir si se relaja geografía. (2026-12-24)",
+      "section": "A"
+    },
+    {
+      "name": "UC Irvine — MES AI & Learning Analytics",
+      "country": "EE.UU.",
+      "reason": "100% online, part-time y profesionalizante, sin tesis. (2026-12-24)",
+      "section": "A"
+    },
+    {
+      "name": "UAB (Alabama) — MS Learning Design & Learning Sciences",
+      "country": "EE.UU.",
+      "reason": "Online asíncrono de diseño instruccional; un solo curso de AI literacy; no top-tier. (2026-12-24)",
+      "section": "A"
+    },
+    {
+      "name": "Sheffield — MA Cognitive Science and Philosophy of AI",
+      "country": "Reino Unido",
+      "reason": "Fuera de geografía, no top-tier; orientación filosófica sin building. (2026-12-24)",
+      "section": "A"
+    },
+    {
+      "name": "ULisboa FMUL — Master in Neurosciences",
+      "country": "Portugal",
+      "reason": "Neurociencia general sin núcleo computacional/AI; inglés no confirmado. (2026-12-24)",
       "section": "B"
     }
   ],
