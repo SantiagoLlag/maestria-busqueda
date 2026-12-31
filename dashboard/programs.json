@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "programs": [
     {
       "id": "cogsup-ncia",
@@ -52,7 +52,7 @@
       "notes": "Acepta psicología; exige programación + ~30 ECTS de matemáticas (cubiertos por transcript ITAM). Oferta típica pide primera clase. IELTS 7.0 / TOEFL 100.",
       "url": "https://study.ed.ac.uk/programmes/postgraduate-taught/108-cognitive-science",
       "deadline": "Entrada sep-2027: abrió oct-2026, cortes 31-mar y 31-may-2027. Proxy Fall 2028: abre oct-2027, aplicar antes del 31-mar-2028",
-      "tuition": "Sin verificar (agregadores: £22,705–£45,410/año)",
+      "tuition": "£43,300/año overseas (tabla oficial 2025-26, fija durante el programa); 2027-28 sin publicar.",
       "labs": "Informatics + PPLS, Centre for Cognitive Science",
       "reviewed": true
     },
@@ -380,7 +380,7 @@
       "status": "Propuesto · en disputa (descartado el 2026-10-08: cog-neuro sin AI central)",
       "notes": "Hedge accesible y barato. Ojo: non-UE debe tener el título antes del 30-jun del año de entrada (ciclo 2026/27) → UNAM debe estar titulada a tiempo para Fall 2028. Ver notas §6.1.",
       "url": "",
-      "deadline": "",
+      "deadline": "Convocatoria 2027/28 publicada: ventana general 9-feb a 28-may-2027; no-UE en el extranjero sin publicar (históricamente inicios de mar). Proxy 2028: inicios de mar-2028.",
       "tuition": "",
       "labs": "",
       "reviewed": false
@@ -1971,6 +1971,30 @@
       "name": "ULisboa FMUL — Master in Neurosciences",
       "country": "Portugal",
       "reason": "Neurociencia general sin núcleo computacional/AI; inglés no confirmado. (2026-12-24)",
+      "section": "B"
+    },
+    {
+      "name": "Abertay — MSc Applied AI and User Experience",
+      "country": "Reino Unido",
+      "reason": "Fuera de geografía, no top-tier; profesional AI+UX sin CLT. (2026-12-31)",
+      "section": "A"
+    },
+    {
+      "name": "Michigan State — MA Educational Statistics and AI",
+      "country": "Estados Unidos",
+      "reason": "100% online para docentes; sin componente cognitivo ni tesis. (2026-12-31)",
+      "section": "A"
+    },
+    {
+      "name": "Oxford PMP — Human-AI Interaction",
+      "country": "Reino Unido",
+      "reason": "Módulo profesional part-time, no maestría de investigación. (2026-12-31)",
+      "section": "A"
+    },
+    {
+      "name": "UCT — Master of Neuroscience",
+      "country": "Sudáfrica",
+      "reason": "Fuera de geografía, no top-tier; neurociencia general con un curso de ML. (2026-12-31)",
       "section": "B"
     }
   ],

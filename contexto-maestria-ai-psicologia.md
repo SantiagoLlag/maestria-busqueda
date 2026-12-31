@@ -483,6 +483,20 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 - **Sin cambios** en UPF Brain and Cognition, Radboud/Donders, Lyon 1 CNS, Tübingen, BCCN Berlin, McGill IPN, CMU MiNT, CityU P100 y uOttawa.
 - **Limitación:** WebFetch bloqueado por DNS (education.uci.edu, dpo.uab.edu). Todos los datos se obtuvieron de extractos de búsqueda de páginas oficiales.
 
+**Cambios detectados en programas ya listados (2026-12-31)**
+
+*Sección A — AI + psicología*
+- **Sin programas nuevos.** Las búsquedas de anuncios recientes ("new master cognitive science AI 2027", "nouveau master sciences cognitives IA 2027", "laurea magistrale 2027/2028 cognitive science", human-AI interaction 2027, learning sciences + AI 2027, España, México/Argentina) sólo devolvieron AI puro (Rice, UChicago, Cornell online, WashU), programas ya listados o evaluados, y los 3 descartes de esta corrida.
+- **Trento Cognitive Science (y por extensión Trento AIS/HCI):** **se publicó la convocatoria 2027/28.** La página del programa muestra una ventana de **9-feb a 28-may-2027 (12:00 CET)**, con cuota de solicitud de €30. Esa ventana parece la general (UE y no-UE residentes en Italia). La ventana para no-UE residentes en el extranjero no aparece en los extractos. En los ciclos anteriores cerró a inicios de marzo (6-mar-2025; 4-mar-2026). Proxy Fall 2028: dic-2027 a inicios de mar-2028. Confirmar con mcs@unitn.it. Fuente: https://corsi.unitn.it/en/node/1387
+- **Edinburgh Cognitive Science MSc:** la tabla oficial 2025-26 da **£43,300** overseas (School of Informatics), con cuota fija durante el programa para nuevos ingresos. Esto resuelve el conflicto con £45,410: esa cifra de Mastersportal probablemente es posterior o estimada. La tabla 2027-28 de Informatics aún no aparece en los extractos. Fuente: https://tuition-fees.is.ed.ac.uk/fees/fee-tables/pgt/2025?page=3
+- **Sin cambios visibles:** ENS-PSL Cogmaster (14-ene a 24-feb-2027), cog-SUP NCIA (ventana hasta el 1-mar-2027), PSL IA et Société (14-ene a 24-feb-2027), Milano HCAI, Padova CogTech, Bologna Digital Minds y Cambridge MPhil NeuroAI. Cambridge cerró el ciclo oct-2027 el 8-dic-2026; para Fall 2028, el proxy es sep a inicios de dic-2027.
+
+*Sección B — AI + neurociencias*
+- **Sin programas nuevos.** Las búsquedas de NeuroAI / neurociencia computacional 2027 sólo devolvieron programas ya listados (Cambridge NeuroAI en A; CityU P100 en B, deadline 30-abr-2027), programas ya descartados (Nottingham, Sheffield, Radboud ML&NC/Neurophysics, Imperial Neurotechnology) y UCT (descartado esta corrida).
+- **Paris-Saclay M2 Computational Neurosciences and Neuroengineering (descartado en B):** la última ventana publicada fue del 15-feb al 30-jun-2026. El M1 Neuroscience (sitio Versailles) ya publica la ventana 2027: Inception del 15-ene al 16-mar-2027 y MonMaster del 8 al 23-mar-2027. Es sólo referencia, porque sigue descartado.
+- **Sin cambios** en UPF Brain and Cognition, Radboud/Donders, Lyon 1 CNS, Tübingen, BCCN Berlin, McGill IPN, CMU MiNT, CityU P100 y uOttawa.
+- **Limitación:** WebFetch bloqueado por DNS (corsi.unitn.it, education.msu.edu). Todos los datos se obtuvieron de extractos de búsqueda de páginas oficiales.
+
 ---
 
 ## 8. Evaluados y descartados
@@ -629,6 +643,9 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | UC Irvine — Master of Education Sciences, concentración AI & Learning Analytics | EE.UU. | Es 100% online, part-time y profesionalizante (12 meses, autofinanciado), sin tesis ni línea de investigación; mismo criterio que Penn LA online. Fuente: https://education.uci.edu/mes_home.html (2026-12-24) |
 | UAB (Alabama at Birmingham) — MS Learning Design & Learning Sciences | EE.UU. | Programa asíncrono online (39 horas) orientado a diseño instruccional, con un solo curso de AI literacy (LDLS 600); no es top-tier en learning sciences ni tiene componente de ML. Fuente: https://catalog.uab.edu/graduate/schoolofeducation/curriculumandinstruction/learningdesignlearningsciences (2026-12-24) |
 | Sheffield — MA Cognitive Science and Philosophy of AI (2027-28) | Reino Unido | Fuera de la geografía base y no es top-tier global; orientación filosófica, sin building ni línea de human-AI/CLT (variante del Cognitive Studies MA). Fuente: https://sheffield.ac.uk/postgraduate/taught/courses/2027/cognitive-science-and-philosophy-ai-ma (2026-12-24) |
+| Abertay University — MSc Applied Artificial Intelligence and User Experience (sep-2027) | Reino Unido | Fuera de la geografía base y no es top-tier global. Acepta psicología (2:2), pero es un programa profesional de 1 año (AI + UX + psicología aplicada), sin línea de CLT ni de investigación. Fuente: https://www.abertay.ac.uk/course-search/postgraduate-taught/applied-artificial-intelligence-and-user-experience/ (2026-12-31) |
+| Michigan State — MA Educational Statistics and AI (online, Fall 2026) | EE.UU. | 100% online, 30 créditos, dirigido a docentes y staff escolar; estadística/AI aplicada a datos educativos, sin componente cognitivo/CLT, sin tesis de investigación. Fuente: https://education.msu.edu/cepse/educational-statistics-and-ai (2026-12-31) |
+| Oxford — Professional Master's Programme, materia Human-AI Interaction (HAI) | Reino Unido | Módulo de formación profesional part-time del Software Engineering Programme, no una maestría de investigación propia. Fuente: https://www.cs.ox.ac.uk/pmp/subjects/HAI.html (2026-12-31) |
 
 > Todas las filas anteriores se evaluaron para la **sección A** (AI + psicología). *UPF Master in Brain and Cognition* se retiró de esta tabla: se reevaluó y vive ahora en la sección B.
 
@@ -671,6 +688,7 @@ Si un programa **no** cumple los criterios, no agregarlo; opcionalmente anotarlo
 | Maastricht — MSc Psychology (Cognitive Neuroscience) / Cognitive and Clinical Neuroscience / Bremen MSc Neurosciences / FU Berlin MCNB | Países Bajos / Alemania | Fuera de la geografía base y no top-tier global; neurociencia cognitiva o clínica sin núcleo de AI/ML (BCCN Berlin ya cubre Berlín en B). (2026-12-17) |
 | FAU — Graduate Certificate in Computational Neuroscience (primavera 2027) | EE.UU. | Es un certificado para estudiantes ya inscritos en FAU, no una maestría. Fuente: https://www.fau.edu/news/2026/computationalneurosciencecertificate/ (2026-12-17) |
 | ULisboa (Faculdade de Medicina) — Master in Neurosciences | Portugal | Neurociencia "de moléculas a cognición" sin núcleo computacional/AI confirmado; inglés sólo según agregadores (no confirmado en el sitio oficial); colegiatura en conflicto (€2,700–7,700). Fuente: https://www.medicina.ulisboa.pt/en/neurosciences (2026-12-24) |
+| UCT (University of Cape Town) — Master of Neuroscience (cohorte 2027) | Sudáfrica | Fuera de la geografía y no top-tier global en NeuroAI; neurociencia general con un solo curso obligatorio de ML para neurociencia. Fuente: https://neuroscience.uct.ac.za/ (2026-12-31) |
 
 ---
 
